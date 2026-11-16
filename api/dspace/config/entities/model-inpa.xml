@@ -2,7 +2,7 @@
 <!DOCTYPE relationships SYSTEM "relationship-types.dtd">
 
 <relationships>
-    <!-- <type>
+     <type>
         <leftType>Publication</leftType>
         <rightType>Person</rightType>
         <leftwardType>isAuthorOfPublication</leftwardType>
@@ -15,7 +15,7 @@
         </rightCardinality>
         <copyToLeft>true</copyToLeft>
     </type>
-
+<!-- 
     <type>
         <leftType>Publication</leftType>
         <rightType>Person</rightType>
@@ -71,10 +71,6 @@
         <copyToLeft>true</copyToLeft>
     </type>
 
-     
-
-    
-
      <type>
         <leftType>Publication</leftType>
         <rightType>Person</rightType>
@@ -88,9 +84,8 @@
         </rightCardinality>
         <copyToLeft>true</copyToLeft>
     </type>
-    -->
-
-    <!-- Novos -->
+  
+   
       <type>
         <leftType>Journal</leftType>
         <rightType>JournalVolume</rightType>
@@ -115,6 +110,6 @@
         <rightCardinality>
             <min>0</min>
         </rightCardinality>
-    </type>
+    </type> -->
     
 </relationships>
