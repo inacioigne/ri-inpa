@@ -30,7 +30,7 @@
 
   "error-page.description.500": "Serviço indisponível",
 
-  "error-page.description.404": "Página não encontrada",
+  "error-page.descripsearch.filters.filtertion.404": "Página não encontrada",
 
   "error-page.orcid.generic-error": "Ocorreu um erro durante o login via ORCID. Certifique-se de ter compartilhado o endereço de e-mail da sua conta ORCID com o DSpace. Se o erro persistir, entre em contato com o administrador",
 
@@ -4917,6 +4917,10 @@
   "search.filters.filter.author.placeholder": "Nome do autor",
 
   "search.filters.filter.author.label": "Pesquisar por nome do autor",
+
+  "search.filters.filter.advisor.head": "Orientador",
+  
+  "search.filters.filter.advisor.placeholder": "Nome do orientador",
 
   "search.filters.filter.birthDate.head": "Data de Nascimento",
 

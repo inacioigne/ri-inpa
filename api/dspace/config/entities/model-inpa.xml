@@ -2,7 +2,7 @@
 <!DOCTYPE relationships SYSTEM "relationship-types.dtd">
 
 <relationships>
-     <type>
+     <!-- <type>
         <leftType>Publication</leftType>
         <rightType>Person</rightType>
         <leftwardType>isAuthorOfPublication</leftwardType>
@@ -14,7 +14,8 @@
             <min>0</min>
         </rightCardinality>
         <copyToLeft>true</copyToLeft>
-    </type>
+    </type> -->
+
 <!-- 
     <type>
         <leftType>Publication</leftType>
@@ -28,7 +29,7 @@
             <min>0</min>
         </rightCardinality>
         <copyToLeft>true</copyToLeft>
-    </type> 
+    </type> -->
 
     <type>
         <leftType>Publication</leftType>
@@ -43,6 +44,8 @@
         </rightCardinality>
         <copyToLeft>true</copyToLeft>
     </type>
+
+    <!--
 
     <type>
         <leftType>Person</leftType>

@@ -348,6 +348,7 @@
         <property name="sidebarFacets">
             <list>
                 <ref bean="searchFilterAuthor" />
+                <ref bean="searchFilterAdvisor" />
                 <ref bean="searchFilterSubject" />
                 <ref bean="searchFilterIssued" />
                 <ref bean="searchFilterContentInOriginalBundle" />
@@ -364,6 +365,7 @@
             <list>
                 <ref bean="searchFilterTitle" />
                 <ref bean="searchFilterAuthor" />
+                <ref bean="searchFilterAdvisor" />
                 <ref bean="searchFilterSubject" />
                 <ref bean="searchFilterIssued" />
                 <ref bean="searchFilterContentInOriginalBundle" />
@@ -3684,6 +3686,24 @@
             <list>
                 <value>dc.contributor.author</value>
                 <value>dc.creator</value>
+            </list>
+        </property>
+        <property name="facetLimit" value="5" />
+        <property name="sortOrderSidebar" value="COUNT" />
+        <property name="sortOrderFilterPage" value="COUNT" />
+        <property name="isOpenByDefault" value="true" />
+        <property name="pageSize" value="10" />
+        <property name="exposeMinAndMaxValue" value="true" />
+    </bean>
+
+    <!-- INPA: FACET ADVISOR-->
+    <bean id="searchFilterAdvisor"
+        class="org.dspace.discovery.configuration.DiscoverySearchFilterFacet">
+        <property name="indexFieldName" value="advisor" />
+        <property name="metadataFields">
+            <list>
+                <value>dc.contributor.advisor</value>
+                <!-- <value>dc.creator</value> -->
             </list>
         </property>
         <property name="facetLimit" value="5" />
