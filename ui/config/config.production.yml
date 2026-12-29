@@ -2,7 +2,7 @@ rest:
   # ssl: true
   # host: ri.inpa.gov.br
   ssl: false
-  host: localhost
+  host: 172.21.202.189
   port: 8080
   # port: 443
   nameSpace: /server
